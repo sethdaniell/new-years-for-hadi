@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100f1b">
+    <meta name="description" content="A little New Year's countdown for Hadi.">
+    <title>For Hadi, with love</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Georgia, "Times New Roman", serif;
+        background: #fff8f1;
+        color: #4a263c;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse at 50% 110%, #f5d6dc 0%, transparent 58%),
+          radial-gradient(ellipse at 15% 15%, #fff0d9 0%, transparent 42%),
+          #fff8f1;
+      }
+
+      body::before,
+      body::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+      }
+
+      body::before {
+        opacity: .6;
+        background-image:
+          radial-gradient(2px 2px at 12% 20%, #d98da4 99%, transparent),
+          radial-gradient(2px 2px at 82% 13%, #d8aa55 99%, transparent),
+          radial-gradient(2px 2px at 72% 38%, #ad86a6 99%, transparent),
+          radial-gradient(2px 2px at 24% 72%, #d8aa55 99%, transparent),
+          radial-gradient(2px 2px at 90% 80%, #d98da4 99%, transparent),
+          radial-gradient(2px 2px at 8% 52%, #ad86a6 99%, transparent);
+        background-size: 360px 310px;
+      }
+
+      body::after {
+        border: 1px solid rgb(162 93 118 / 18%);
+        inset: 18px;
+        border-radius: 2px;
+      }
+
+      main {
+        position: relative;
+        z-index: 1;
+        width: min(680px, calc(100% - 44px));
+        padding: clamp(24px, 5vw, 52px) 24px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 24px;
+        color: #a64e70;
+        font: 500 .72rem/1.5 system-ui, sans-serif;
+        letter-spacing: .28em;
+        text-transform: uppercase;
+      }
+
+      .bouquet {
+        display: block;
+        width: min(210px, 58vw);
+        height: auto;
+        margin: -6px auto 16px;
+        overflow: visible;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(3.2rem, 11vw, 6.8rem);
+        font-weight: 400;
+        letter-spacing: -.055em;
+        line-height: .98;
+      }
+
+      h1 span {
+        display: block;
+        color: #b65b79;
+        font-style: italic;
+      }
+
+      .message {
+        max-width: 430px;
+        margin: 26px auto 42px;
+        color: #735b68;
+        font-size: clamp(1rem, 2.8vw, 1.16rem);
+        line-height: 1.8;
+      }
+
+      .countdown-label {
+        margin: 0 0 16px;
+        color: #86516a;
+        font: 500 .72rem/1.5 system-ui, sans-serif;
+        letter-spacing: .2em;
+        text-transform: uppercase;
+      }
+
+      .countdown {
+        display: flex;
+        justify-content: center;
+        gap: clamp(10px, 4vw, 28px);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .unit { min-width: 66px; }
+
+      .value {
+        display: block;
+        color: #4a263c;
+        font-size: clamp(2.2rem, 8vw, 3.5rem);
+        line-height: 1.1;
+      }
+
+      .unit-name {
+        display: block;
+        margin-top: 8px;
+        color: #866f7c;
+        font: 500 .65rem/1.4 system-ui, sans-serif;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+      }
+
+      .heart {
+        display: inline-block;
+        margin-top: 42px;
+        color: #b65b79;
+        font-size: 1.1rem;
+        animation: glow 2.4s ease-in-out infinite;
+      }
+
+      @keyframes glow {
+        50% { opacity: .55; transform: scale(1.12); }
+      }
+
+      @media (max-width: 420px) {
+        body::after { inset: 10px; }
+        .unit { min-width: 54px; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation-duration: .01ms !important;
+          animation-iteration-count: 1 !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">A little something for</p>
+      <svg class="bouquet" viewBox="0 0 220 140" role="img" aria-label="Three tulips in pink, lavender, and golden yellow">
+        <g fill="none" stroke="#68836a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+          <path d="M66 61c3 27 9 44 22 65M110 51v75M154 61c-3 27-9 44-22 65"/>
+          <path d="M82 103c-18-14-29-12-34-9 8 17 20 22 37 19M138 103c18-14 29-12 34-9-8 17-20 22-37 19M102 113c-13 0-20 8-21 17 13 3 22-2 29-12M118 113c13 0 20 8 21 17-13 3-22-2-29-12"/>
+        </g>
+        <path fill="#d97996" d="M48 51c-2-14 2-29 10-31 6-1 9 8 11 13 3-8 9-14 15-11 9 4 9 20 5 31-9 14-31 14-41-2z"/>
+        <path fill="#a88db5" d="M88 42c-2-16 3-31 12-33 6-1 9 9 10 14 4-9 10-15 17-11 9 5 9 22 4 33-10 15-32 15-43-3z"/>
+        <path fill="#e2b64d" d="M132 51c-2-14 2-29 10-31 6-1 9 8 11 13 3-8 9-14 15-11 9 4 9 20 5 31-9 14-31 14-41-2z"/>
+        <path fill="#f3b4bd" d="M48 51c7 5 14 5 21-1 7 6 14 6 20 1-9 14-31 14-41 0z"/>
+        <path fill="#d8c6df" d="M88 42c7 6 15 6 22-1 7 7 14 7 21 1-10 15-32 15-43-1z"/>
+        <path fill="#f4d68c" d="M132 51c7 5 14 5 21-1 7 6 14 6 20 1-9 14-31 14-41 0z"/>
+      </svg>
+      <h1>Hadi<span>&amp; me</span></h1>
+      <p class="message">One more year, one more chapter, and a thousand little reasons I'm glad it's you.</p>
+      <p class="countdown-label" id="countdown-label">Counting down to our next chapter</p>
+      <div class="countdown" id="countdown" aria-labelledby="countdown-label">
+        <div class="unit"><span class="value" id="days">00</span><span class="unit-name">Days</span></div>
+        <div class="unit"><span class="value" id="hours">00</span><span class="unit-name">Hours</span></div>
+        <div class="unit"><span class="value" id="minutes">00</span><span class="unit-name">Minutes</span></div>
+        <div class="unit"><span class="value" id="seconds">00</span><span class="unit-name">Seconds</span></div>
+      </div>
+      <span class="heart" aria-hidden="true">♡</span>
+    </main>
+    <script>
+      const newYear = new Date(2027, 0, 1, 0, 0, 0);
+      const fields = {
+        days: document.getElementById("days"),
+        hours: document.getElementById("hours"),
+        minutes: document.getElementById("minutes"),
+        seconds: document.getElementById("seconds")
+      };
+      const label = document.getElementById("countdown-label");
+
+      function updateCountdown() {
+        const remaining = Math.max(0, newYear.getTime() - Date.now());
+        const seconds = Math.floor(remaining / 1000);
+        fields.days.textContent = String(Math.floor(seconds / 86400)).padStart(2, "0");
+        fields.hours.textContent = String(Math.floor((seconds % 86400) / 3600)).padStart(2, "0");
+        fields.minutes.textContent = String(Math.floor((seconds % 3600) / 60)).padStart(2, "0");
+        fields.seconds.textContent = String(seconds % 60).padStart(2, "0");
+
+        if (remaining === 0) {
+          label.textContent = "Here's to a beautiful new year together";
+        }
+      }
+
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+    </script>
+  </body>
+</html>
